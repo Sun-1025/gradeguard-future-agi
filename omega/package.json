@@ -1,0 +1,1 @@
+{"dependencies":{"@future-agi/omega-core":"1.7.0"},"description":"GradeGuard as an Omega agent for Future AGI Hacks Track 01","engines":{"node":">=22.18"},"name":"gradeguard-omega","private":true,"scripts":{"start":"node agent.mjs","test":"node --test"},"type":"module","version":"1.0.0"}
